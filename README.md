@@ -109,7 +109,7 @@ This makes XGBoost more suitable for recall-sensitive applications such as medic
 ---
 
 ### Calibration Analysis
-Calibration (reliability) plots showed:
+Calibration plots showed:
 
 - Logistic Regression produced better-calibrated probabilities
 - XGBoost tended to be overconfident in certain probability ranges
